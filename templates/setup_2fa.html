@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Setup 2FA - Secure Login</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Setup Two-Factor Authentication</h1>
+        <p>Scan this QR code with your authenticator app:</p>
+        <div class="qr-container">
+            <img src="{{ qr_path }}" alt="QR Code">
+        </div>
+        <p>Or manually enter this secret:</p>
+        <div class="secret-code">{{ secret }}</div>
+        <a href="/login">Proceed to Login</a>
+    </div>
+</body>
+</html>

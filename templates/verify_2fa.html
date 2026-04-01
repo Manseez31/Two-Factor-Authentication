@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Verify 2FA - Secure Login</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Enter 2FA Code</h1>
+        {% if error %}
+            <div class="error">{{ error }}</div>
+        {% endif %}
+        <form method="post" action="/verify_2fa">
+            <label>OTP:</label>
+            <input type="text" name="otp" required maxlength="6" pattern="[0-9]{6}" placeholder="000000">
+            <input type="submit" value="Verify">
+        </form>
+        <a href="/login">Back to Login</a>
+    </div>
+</body>
+</html>

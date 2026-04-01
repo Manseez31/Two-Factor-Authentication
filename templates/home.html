@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home - Secure Login</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        {% if session.authenticated %}
+            <h1>Welcome, {{ session.username }}!</h1>
+            <p>You are successfully logged in with 2FA.</p>
+            <a href="/logout">Logout</a>
+        {% else %}
+            <h1>Secure 2FA Login</h1>
+            <p>Protect your account with two-factor authentication.</p>
+            <a href="/register">Register</a> | <a href="/login">Login</a>
+        {% endif %}
+    </div>
+</body>
+</html>
